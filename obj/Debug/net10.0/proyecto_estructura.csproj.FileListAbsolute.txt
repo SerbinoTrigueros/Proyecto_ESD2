@@ -1,0 +1,14 @@
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\proyecto_estructura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\proyecto_estructura.AssemblyInfoInputs.cache
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\proyecto_estructura.AssemblyInfo.cs
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\proyecto_estructura.csproj.CoreCompileInputs.cache
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\bin\Debug\net10.0\proyecto_estructura.exe
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\bin\Debug\net10.0\proyecto_estructura.deps.json
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\bin\Debug\net10.0\proyecto_estructura.runtimeconfig.json
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\bin\Debug\net10.0\proyecto_estructura.dll
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\bin\Debug\net10.0\proyecto_estructura.pdb
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\proyecto_estructura.dll
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\refint\proyecto_estructura.dll
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\proyecto_estructura.pdb
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\proyecto_estructura.genruntimeconfig.cache
+C:\Users\serbi\source\repos\proyecto_estructura\proyecto_estructura\obj\Debug\net10.0\ref\proyecto_estructura.dll
